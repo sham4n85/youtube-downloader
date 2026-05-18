@@ -1,0 +1,9 @@
+services:
+  ytdl:
+    build: .
+    container_name: youtube-downloader
+    ports:
+      - "5000:5000"
+    volumes:
+      - /mnt/d/Video:/downloads
+    restart: unless-stopped
